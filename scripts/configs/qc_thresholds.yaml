@@ -1,0 +1,15 @@
+# Variant/sample QC defaults (tune per dataset)
+variants:
+  maf: 0.01
+  geno: 0.05      # max missingness per SNP
+  hwe: 1e-6       # optional; consider population structure carefully
+samples:
+  mind: 0.10      # max missingness per sample
+
+ld_prune:
+  window_kb: 50
+  step: 5
+  r2: 0.2
+
+pca:
+  n_pcs: 20
